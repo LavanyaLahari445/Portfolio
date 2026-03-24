@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="PORTFOLIO.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo">Portfolio</h1>
+                <ul id="sidemenu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">skills</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark nav-icon close-icon" onclick="closemenu()"></i>
+           </ul>
+           <i class="fa-solid fa-bars nav-icon open-icon" onclick="openmenu()"></i>
+        </nav>
+     </div>
+        <div class="header-text">
+            <h1>Hi, I'am , <span>Chittari Burugala Lavanya Lahari</span> </h1>
+       </div>
+    <!-- about -->
+    <div  id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                <img src="image.jpg">
+                </div>
+                <div class="about-col-2"><h1 class="subtitle"> About Me</h1>
+                    <p>An enthusiastic Electronics and Communication Engineering
+                       undergraduat with a strong interest in software development.
+                       Seeking an entry-level opportunity in a tech-driven organization
+                       where I can apply my programming knowledge, problem-solving
+                       skills, and eagerness to learn by contributing to real-world
+                       software projects.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="openTab('Education',this)">Education</p>
+                        <p class="tab-links" onclick="openTab('Internships',this)">Internships</p>
+                        <p class="tab-links" onclick="openTab('acheivements',this)">acheivements</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="Education">
+                        <ul>
+                           <li class="edu-item">
+                               <div class="edu-text">
+                                   <span>2022-2026</span><br>SVR Engineering College, Electronics and Communication Engineering, Nandyal.
+                                </div>
+                             </li>
+                           <li class="edu-item">
+                            <div class="edu-text">
+                                <span>2020-2022</span><br>Intermediate, Rao's Engineering College, MPC, Nandyal.
+                            </div>
+                          </li>
+                           <li class="edu-item">
+                            <div class="edu-text">
+                                <span>2020</span><br>SSC, Sri Sankalp.</div>
+                           </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Internships">
+                        <ul class="cert-list">
+                           <li class="cert-item">
+                              <div class="cert-text"><span>EDU skills</span><br>Web Full Stack Developer Virtual Internship</div>
+                              <div class="cert-icon-wrapper"><a href="internship.pdf" target="_blank" class="cert-icon">
+                                <i class="fas fa-link"></i></a>
+                              </div>
+                           </li>
+                        </ul>
+
+                    </div>
+                    <div class="tab-contents" id="acheivements">
+                        <ul class="cert-list">
+                           <li class="cert-item">
+                              <div class="cert-text"><span>IBM</span><br>Introduction to Artificial Intelligence</div>
+                              <div class="cert-icon-wrapper"><a href="cer-1.pdf" target="_blank" class="cert-icon">
+                                <i class="fas fa-link"></i></a>
+                              </div>
+                           </li>
+
+                           <li class="cert-item">
+                              <div class="cert-text"><span>Google cloud</span><br>Successfully completed a Google Cloud certification</div>
+                              <div class="cert-icon-wrapper"><a href="certificates/ibm-ai.pdf" target="_blank" class="cert-icon">
+                                <i class="fas fa-link"></i></a>
+                              </div>
+                           </li>
+                           <li class="cert-item">
+                              <div class="cert-text"><span>Gen AI Study Jams</span><br>Successfully completed a Gen AI Study Jams certification</div>
+                              <div class="cert-icon-wrapper"><a href="cer-3.pdf" target="_blank" class="cert-icon">
+                                <i class="fas fa-link"></i></a>
+                              </div>
+                           </li>
+                           <li class="cert-item">
+                              <div class="cert-text"><span>NPTEL</span><br>Successfully completed a NPTEL certification</div>
+                              <div class="cert-icon-wrapper"><a href="cer-4.pdf" target="_blank" class="cert-icon">
+                                <i class="fas fa-link"></i></a>
+                              </div>
+                           </li>
+                        </ul>
+                    </div>
+                     
+               </div>
+        </div>
+    </div><br><br>
+
+
+
+
+    <h1 class="sub-title">My <span>Skills</span></h1>
+    <div id="skills" class="container">
+        <!-- <h1 class="heading1">Technical Skills</h1> -->
+        <div class="skills">
+            <h2>HTML</h2>
+            <div class="progress-bar">
+                <div class="html"><span>85%</span></div>
+            </div>
+            <h2>CSS</h2>
+            <div class="progress-bar">
+                <div class="css"><span>70%</span></div>
+            </div>
+            <h2>C</h2>
+            <div class="progress-bar">
+                <div class="c"><span>60%</span></div>
+            </div>
+            <h2>Python</h2>
+            <div class="progress-bar">
+                <div class="python"><span>70%</span></div>
+            </div>
+            <h2>Figma</h2>
+            <div class="progress-bar">
+                <div class="Figma"><span>50%</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="container1">
+        <div class="card">
+            <div class="percent" style="--clr:#04fc43;--num:90;">
+                <div class="dot"></div>
+                <svg>
+                    <circle cx="70" cy="70" r="70"></circle>
+                    <circle cx="70" cy="70" r="70"></circle>
+                </svg>
+                <div class="number">
+                    <h2>90<span>%</span></h2>
+                    <p>Creativity</p>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="percent" style="--clr:#fee800;--num:85;">
+                <div class="dot"></div>
+                <svg>
+                    <circle cx="70" cy="70" r="70"></circle>
+                    <circle cx="70" cy="70" r="70"></circle>
+                </svg>
+                <div class="number">
+                    <h2>85<span>%</span></h2>
+                    <p>Communication</p>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="percent" style="--clr:#ff00be;--num:85;">
+                <div class="dot"></div>
+                <svg>
+                    <circle cx="70" cy="70" r="70"></circle>
+                    <circle cx="70" cy="70" r="70"></circle>
+                </svg>
+                <div class="number">
+                    <h2>80<span>%</span></h2>
+                    <p>Adaptability</p>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="percent" style="--clr:#06ccff;--num:85;">
+                <div class="dot"></div>
+                <svg>
+                    <circle cx="70" cy="70" r="70"></circle>
+                    <circle cx="70" cy="70" r="70"></circle>
+                </svg>
+                <div class="number">
+                    <h2>85<span>%</span></h2>
+                    <p>Creativity</p>
+                </div>
+            </div>
+        </div>   
+        <  
+    </div>
+ </section>
+ <!-- ---------------------------portfolio-------------------------------------------- -->
+  <div id="portfolio">
+    <div class="portfolio-container">
+        <h1 class="sub-title">My Work </h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="image.jpg"> 
+                <div class="layer"><h3>Amazon clone</h3> 
+                <p>Created a static clone of the Amazon homepage using HTML and CSS, focusing on layout design and responsiveness without backend functionality</p>
+                <a href="#"><i class="fa-solid fa-link"></i></a>  <!---- #amazon app link -->
+                </div>
+            </div>
+        </div>
+        <a href="#"class="btn">see more</a>
+    </div>
+  </div>
+  <!-- ----------------------------------------contact--------------------------------- -->
+  <div id="contact">
+     <div class="contact-container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="contact-heading">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> lavanyalahari212004@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone-flip"></i> 7013366727</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/lavanya-lahari-b1b68928b"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/LavanyaLahari445"><i class="fa-brands fa-github"></i></a>
+               </div >
+                     <a  href="lavanya445-resume.pdf" class="btn btn2" download="Lavanya Lahari-Resume">  Download CV</a>
+
+
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your email" required>
+                    <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+               </form>
+               <span id="msg"></span>
+           </div>
+       </div>
+      </div>
+    </div>
+    <div class="copyright">
+          Copyright © 2025 Lavanya Lahari. Made with <i class="fa-solid fa-heart"></i> |
+          Electronics and Communication Engineering Undergraduate
+   </div>
+
+
+
+  <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function openTab(tabname, element) {
+            for(tablink of tablinks){
+            tablink.classList.remove("active-link")
+            }
+            for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+            
+   </script>
+   <script>
+    var sidemenu=document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+    function closemenu(){
+        sidemenu.style.right="-200px";
+    }
+    
+   </script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbwjR4_WLgI1nvJ73ZmK7W0KR-pfDVyazpvghSKAty-oFiC1W79J09vVwafF4VoCfc_X/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg=document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent sucessfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
